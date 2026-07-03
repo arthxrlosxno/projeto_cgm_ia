@@ -1,0 +1,25 @@
+==========================================================================
+FASE 4 - TESTES DE HIPOTESE (Wilcoxon pareado)
+==========================================================================
+alpha = 0.050 | testes = 6 | alpha Bonferroni = 0.0083
+Conclusao usa o alpha de Bonferroni (corrige multiplas comparacoes).
+
+--------------------------------------------------------------------------
+METRICA: f1_macro
+--------------------------------------------------------------------------
+  RandomForest vs LSTM       media: 0.8015 vs 0.7486 (dif=+0.0530) | p=1.86e-09
+        -> SIGNIFICATIVO (Bonferroni): RandomForest e melhor
+  RandomForest vs GRU        media: 0.8015 vs 0.7527 (dif=+0.0488) | p=1.86e-09
+        -> SIGNIFICATIVO (Bonferroni): RandomForest e melhor
+  LSTM vs GRU                media: 0.7486 vs 0.7527 (dif=-0.0042) | p=2.71e-01
+        -> NAO significativo -> modelos equivalentes nesta metrica
+
+--------------------------------------------------------------------------
+METRICA: recall_hipo
+--------------------------------------------------------------------------
+  RandomForest vs LSTM       media: 0.5612 vs 0.9362 (dif=-0.3750) | p=1.71e-06
+        -> SIGNIFICATIVO (Bonferroni): LSTM e melhor
+  RandomForest vs GRU        media: 0.5612 vs 0.9260 (dif=-0.3648) | p=1.72e-06
+        -> SIGNIFICATIVO (Bonferroni): GRU e melhor
+  LSTM vs GRU                media: 0.9362 vs 0.9260 (dif=+0.0102) | p=6.50e-02
+        -> NAO significativo -> modelos equivalentes nesta metrica

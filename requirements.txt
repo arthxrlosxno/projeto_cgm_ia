@@ -1,0 +1,16 @@
+# Projeto Final IA - Classificacao de Estado Glicemico
+# Versoes efetivamente instaladas no ambiente de desenvolvimento.
+#
+# IMPORTANTE (Windows): o TensorFlow tem caminhos internos muito longos e estoura
+# o limite de 260 caracteres (MAX_PATH) se o venv ficar numa pasta profunda.
+# Por isso o ambiente foi criado num caminho curto:  C:\glvenv
+#   python -m venv C:\glvenv
+#   C:\glvenv\Scripts\python -m pip install -r requirements.txt
+
+pandas==3.0.4
+numpy==2.4.6
+scikit-learn==1.9.0
+scipy==1.17.1
+matplotlib==3.11.0
+joblib==1.5.3
+tensorflow-cpu==2.21.0
